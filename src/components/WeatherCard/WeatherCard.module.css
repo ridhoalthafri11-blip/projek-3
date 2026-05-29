@@ -1,0 +1,114 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px;
+  padding: 1.4rem;
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at top, rgba(14, 116, 144, 0.8), rgba(8, 15, 33, 0.92) 42%),
+    linear-gradient(180deg, rgba(12, 21, 47, 0.96), rgba(6, 10, 24, 0.96));
+  border: 1px solid rgba(125, 211, 252, 0.24);
+  box-shadow: 0 26px 70px rgba(14, 22, 44, 0.4);
+  transition:
+    transform 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 85px rgba(14, 22, 44, 0.52);
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.overline {
+  margin: 0;
+  color: rgba(186, 230, 253, 0.72);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.city {
+  margin: 0.45rem 0 0;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.iconBadge {
+  display: grid;
+  place-items: center;
+  width: 3.15rem;
+  height: 3.15rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 1.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.temperatureBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.temperature {
+  margin: 0;
+  color: #fff;
+  font-size: 4.2rem;
+  font-weight: 800;
+  line-height: 0.95;
+}
+
+.condition {
+  margin: 0;
+  color: rgba(241, 245, 249, 0.84);
+  font-size: 1.05rem;
+}
+
+.metaRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.metaLabel {
+  color: rgba(192, 225, 248, 0.68);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.metaValue {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .card {
+    min-height: auto;
+  }
+
+  .temperature {
+    font-size: 3.2rem;
+  }
+}

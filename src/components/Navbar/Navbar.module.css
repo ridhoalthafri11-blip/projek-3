@@ -1,0 +1,83 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(8, 15, 33, 0.68);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 60px rgba(14, 22, 44, 0.32);
+}
+
+.brandBlock {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.7rem;
+  background: linear-gradient(180deg, #38bdf8, #1d4ed8);
+  font-size: 1.05rem;
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.28);
+}
+
+.brandName {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.brandSubtitle {
+  margin: 0.2rem 0 0;
+  color: rgba(226, 232, 240, 0.72);
+  font-size: 0.68rem;
+}
+
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: min(320px, 55vw);
+  padding: 0.72rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(14, 23, 46, 0.9);
+  border: 1px solid rgba(71, 85, 105, 0.58);
+}
+
+.searchIcon {
+  font-size: 0.9rem;
+  color: #bae6fd;
+}
+
+.searchInput {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #f8fafc;
+  font-size: 0.9rem;
+}
+
+.searchInput::placeholder {
+  color: rgba(148, 163, 184, 0.8);
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    align-items: flex-start;
+    border-radius: 1.3rem;
+    flex-direction: column;
+  }
+
+  .searchWrapper {
+    min-width: 100%;
+  }
+}

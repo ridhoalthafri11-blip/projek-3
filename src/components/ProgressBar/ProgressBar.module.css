@@ -1,0 +1,73 @@
+.progressCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1.25rem 1.2rem;
+  border-radius: 1.45rem;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 17px 45px rgba(4, 120, 87, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.12);
+}
+
+.headerRow,
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #059669;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0.25rem 0 0;
+  color: #064e3b;
+  font-size: 1.08rem;
+}
+
+.percentBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.28rem 0.5rem;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 0.62rem;
+  font-weight: 800;
+}
+
+.metaText {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.barTrack {
+  width: 100%;
+  height: 0.78rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #d1fae5;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #10b981, #fbbf24);
+  transition: width 0.32s ease;
+}
+
+.summaryText {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
